@@ -1,7 +1,3 @@
-Welcome to the kino_live_view_native wiki!
-
-## Testing Checklist
-
 When testing changes made to the Kino LiveView Native library, make sure to test the following features:
 
 * [X] Event handlers on native
