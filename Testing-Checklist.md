@@ -1,10 +1,11 @@
 When testing changes made to the Kino LiveView Native library, make sure to test the following features:
 
-* [X] Event handlers on native
-* [X] Event handlers on web
-* [X] Code reloading on native
-* [X] Code reloading on web
-* [X] Reloading the page multiple times
-* [X] Executing the LiveView Native code cell multiple times
+* [ ] Event handlers on native
+* [ ] Event handlers on web
+* [ ] Code reloading on native
+* [ ] Code reloading on web
+* [ ] Reloading the page multiple times
+* [ ] Executing the LiveView Native code cell multiple times
+* [ ] Stylesheets can recompile (Add a modifier and reload the cell, this may take ~5 seconds to update due to Livebook file saving restrictions)
 
 There's a `notebooks/example.livemd` file to make this process easier.
